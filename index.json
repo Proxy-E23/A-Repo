@@ -54,6 +54,24 @@
     ]
   },
   {
+    "name": "Aniyomi: Gofile",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.gofile",
+    "apk": "aniyomi-all.gofile-v16.2.apk",
+    "lang": "all",
+    "code": 2,
+    "version": "16.2",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Gofile",
+        "lang": "all",
+        "id": "7167311423213818768",
+        "baseUrl": "https://gofile.io",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Google Drive",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.googledrive",
     "apk": "aniyomi-all.googledrive-v14.33.apk",
