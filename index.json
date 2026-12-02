@@ -110,10 +110,10 @@
   {
     "name": "Aniyomi: MEGA",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.meganz",
-    "apk": "aniyomi-all.meganz-v14.21.apk",
+    "apk": "aniyomi-all.meganz-v14.23.apk",
     "lang": "all",
-    "code": 21,
-    "version": "14.21",
+    "code": 23,
+    "version": "14.23",
     "nsfw": 0,
     "sources": [
       {
@@ -189,10 +189,10 @@
   {
     "name": "Aniyomi: El Abismo de Darkrai",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.elabismodedarkrai",
-    "apk": "aniyomi-es.elabismodedarkrai-v14.6.apk",
+    "apk": "aniyomi-es.elabismodedarkrai-v14.7.apk",
     "lang": "es",
-    "code": 6,
-    "version": "14.6",
+    "code": 7,
+    "version": "14.7",
     "nsfw": 0,
     "sources": [
       {
@@ -207,10 +207,10 @@
   {
     "name": "Aniyomi: FallenSubs",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.fallensubs",
-    "apk": "aniyomi-es.fallensubs-v14.15.apk",
+    "apk": "aniyomi-es.fallensubs-v14.16.apk",
     "lang": "es",
-    "code": 15,
-    "version": "14.15",
+    "code": 16,
+    "version": "14.16",
     "nsfw": 0,
     "sources": [
       {
