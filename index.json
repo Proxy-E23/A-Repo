@@ -241,6 +241,24 @@
     ]
   },
   {
+    "name": "Aniyomi: Kite Subs",
+    "pkg": "eu.kanade.tachiyomi.animeextension.es.kitesubs",
+    "apk": "aniyomi-es.kitesubs-v16.1.apk",
+    "lang": "es",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Kite Subs",
+        "lang": "es",
+        "id": "3971553548600563218",
+        "baseUrl": "https://kitesubs.ktrow.net",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Vampir no Fansub",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.vampirnofansub",
     "apk": "aniyomi-es.vampirnofansub-v14.2.apk",
