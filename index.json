@@ -174,6 +174,46 @@
         ]
       },
       {
+        "name": "Torrentio (Torrent / Debrid)",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.torrentio",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.torrentio-v16.14.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.torrentio.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "14",
+        "versionName": "16.14",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3688044905832724625",
+            "name": "Torrentio (Torrent / Debrid)",
+            "language": "all",
+            "homeUrl": "https://torrentio.strem.fun"
+          }
+        ]
+      },
+      {
+        "name": "Torrentio Anime (Torrent / Debrid)",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.torrentioanime",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.torrentioanime-v16.26.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.torrentioanime.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "26",
+        "versionName": "16.26",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7490206640756700883",
+            "name": "Torrentio Anime (Torrent / Debrid)",
+            "language": "all",
+            "homeUrl": "https://torrentio.strem.fun"
+          }
+        ]
+      },
+      {
         "name": "BeatZ Anime",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.beatzanime",
         "resources": {
