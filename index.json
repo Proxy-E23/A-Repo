@@ -31,12 +31,12 @@
         "name": "Collected Notes",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.collectednotes",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/apk/aniyomi-all.collectednotes-v14.15.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/apk/aniyomi-all.collectednotes-v14.16.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/icon/eu.kanade.tachiyomi.animeextension.all.collectednotes.png"
         },
         "extensionLib": "14",
-        "versionCode": "15",
-        "versionName": "14.15",
+        "versionCode": "16",
+        "versionName": "14.16",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -91,12 +91,12 @@
         "name": "Google Drive",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.googledrive",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/apk/aniyomi-all.googledrive-v14.35.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/apk/aniyomi-all.googledrive-v14.36.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/icon/eu.kanade.tachiyomi.animeextension.all.googledrive.png"
         },
         "extensionLib": "14",
-        "versionCode": "35",
-        "versionName": "14.35",
+        "versionCode": "36",
+        "versionName": "14.36",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -131,12 +131,12 @@
         "name": "MEGA",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.meganz",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/apk/aniyomi-all.meganz-v14.25.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/apk/aniyomi-all.meganz-v14.26.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/icon/eu.kanade.tachiyomi.animeextension.all.meganz.png"
         },
         "extensionLib": "14",
-        "versionCode": "25",
-        "versionName": "14.25",
+        "versionCode": "26",
+        "versionName": "14.26",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -174,6 +174,46 @@
         ]
       },
       {
+        "name": "Torrentio (Torrent / Debrid)",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.torrentio",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/apk/aniyomi-all.torrentio-v16.14.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/icon/eu.kanade.tachiyomi.animeextension.all.torrentio.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "14",
+        "versionName": "16.14",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3688044905832724625",
+            "name": "Torrentio (Torrent / Debrid)",
+            "language": "all",
+            "homeUrl": "https://torrentio.strem.fun"
+          }
+        ]
+      },
+      {
+        "name": "Torrentio Anime (Torrent / Debrid)",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.torrentioanime",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/apk/aniyomi-all.torrentioanime-v16.26.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/icon/eu.kanade.tachiyomi.animeextension.all.torrentioanime.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "26",
+        "versionName": "16.26",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7490206640756700883",
+            "name": "Torrentio Anime (Torrent / Debrid)",
+            "language": "all",
+            "homeUrl": "https://torrentio.strem.fun"
+          }
+        ]
+      },
+      {
         "name": "BeatZ Anime",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.beatzanime",
         "resources": {
@@ -197,12 +237,12 @@
         "name": "DantalianSubs",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.dantaliansubs",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/apk/aniyomi-es.dantaliansubs-v14.11.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/apk/aniyomi-es.dantaliansubs-v14.12.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/icon/eu.kanade.tachiyomi.animeextension.es.dantaliansubs.png"
         },
         "extensionLib": "14",
-        "versionCode": "11",
-        "versionName": "14.11",
+        "versionCode": "12",
+        "versionName": "14.12",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -217,12 +257,12 @@
         "name": "El Abismo de Darkrai",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.elabismodedarkrai",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/apk/aniyomi-es.elabismodedarkrai-v14.9.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/apk/aniyomi-es.elabismodedarkrai-v14.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/icon/eu.kanade.tachiyomi.animeextension.es.elabismodedarkrai.png"
         },
         "extensionLib": "14",
-        "versionCode": "9",
-        "versionName": "14.9",
+        "versionCode": "10",
+        "versionName": "14.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -237,12 +277,12 @@
         "name": "FallenSubs",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.fallensubs",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/apk/aniyomi-es.fallensubs-v14.18.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/apk/aniyomi-es.fallensubs-v14.19.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/icon/eu.kanade.tachiyomi.animeextension.es.fallensubs.png"
         },
         "extensionLib": "14",
-        "versionCode": "18",
-        "versionName": "14.18",
+        "versionCode": "19",
+        "versionName": "14.19",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -277,12 +317,12 @@
         "name": "Kite Subs",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.kitesubs",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/apk/aniyomi-es.kitesubs-v16.3.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/apk/aniyomi-es.kitesubs-v16.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/icon/eu.kanade.tachiyomi.animeextension.es.kitesubs.png"
         },
         "extensionLib": "16",
-        "versionCode": "3",
-        "versionName": "16.3",
+        "versionCode": "4",
+        "versionName": "16.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -317,12 +357,12 @@
         "name": "Wing Zero Plus",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.wingzeroplus",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/apk/aniyomi-es.wingzeroplus-v14.16.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/apk/aniyomi-es.wingzeroplus-v14.17.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@beta-repo/icon/eu.kanade.tachiyomi.animeextension.es.wingzeroplus.png"
         },
         "extensionLib": "14",
-        "versionCode": "16",
-        "versionName": "14.16",
+        "versionCode": "17",
+        "versionName": "14.17",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
