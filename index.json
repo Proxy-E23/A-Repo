@@ -337,12 +337,12 @@
         "name": "Vampir no Fansub",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.vampirnofansub",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-es.vampirnofansub-v14.3.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-es.vampirnofansub-v14.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.vampirnofansub.png"
         },
         "extensionLib": "14",
-        "versionCode": "3",
-        "versionName": "14.3",
+        "versionCode": "4",
+        "versionName": "14.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
