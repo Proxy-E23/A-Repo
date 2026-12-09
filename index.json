@@ -317,12 +317,12 @@
         "name": "Kite Subs",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.kitesubs",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-es.kitesubs-v16.5.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-es.kitesubs-v16.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.kitesubs.png"
         },
         "extensionLib": "16",
-        "versionCode": "5",
-        "versionName": "16.5",
+        "versionCode": "6",
+        "versionName": "16.6",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
