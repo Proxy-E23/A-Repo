@@ -214,6 +214,26 @@
         ]
       },
       {
+        "name": "AnimeAv1",
+        "packageName": "eu.kanade.tachiyomi.animeextension.es.animeav1",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-es.animeav1-v16.9.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.animeav1.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "9",
+        "versionName": "16.9",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1563723619853520901",
+            "name": "AnimeAv1",
+            "language": "es",
+            "homeUrl": "https://animeav1.com"
+          }
+        ]
+      },
+      {
         "name": "BeatZ Anime",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.beatzanime",
         "resources": {
