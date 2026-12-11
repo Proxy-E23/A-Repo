@@ -217,12 +217,12 @@
         "name": "AnimeAv1",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.animeav1",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-es.animeav1-v16.12.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-es.animeav1-v16.14.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.animeav1.png"
         },
         "extensionLib": "16",
-        "versionCode": "12",
-        "versionName": "16.12",
+        "versionCode": "14",
+        "versionName": "16.14",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
