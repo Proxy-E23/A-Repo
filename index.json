@@ -151,12 +151,12 @@
         "name": "Nyaa (Torrent)",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.nyaatorrent",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.nyaatorrent-v16.20.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.nyaatorrent-v16.21.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.nyaatorrent.png"
         },
         "extensionLib": "16",
-        "versionCode": "20",
-        "versionName": "16.20",
+        "versionCode": "21",
+        "versionName": "16.21",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
