@@ -131,12 +131,12 @@
         "name": "MEGA",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.meganz",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.meganz-v16.28.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.meganz-v16.30.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.meganz.png"
         },
         "extensionLib": "16",
-        "versionCode": "28",
-        "versionName": "16.28",
+        "versionCode": "30",
+        "versionName": "16.30",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
