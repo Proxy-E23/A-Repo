@@ -51,12 +51,12 @@
         "name": "Drime",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.drime",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.drime-v16.7.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.drime-v16.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.drime.png"
         },
         "extensionLib": "16",
-        "versionCode": "7",
-        "versionName": "16.7",
+        "versionCode": "9",
+        "versionName": "16.9",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -71,12 +71,12 @@
         "name": "Gofile",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.gofile",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.gofile-v16.10.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.gofile-v16.11.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.gofile.png"
         },
         "extensionLib": "16",
-        "versionCode": "10",
-        "versionName": "16.10",
+        "versionCode": "11",
+        "versionName": "16.11",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -111,12 +111,12 @@
         "name": "MediaFire",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.mediafire",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.mediafire-v16.21.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.mediafire-v16.22.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.mediafire.png"
         },
         "extensionLib": "16",
-        "versionCode": "21",
-        "versionName": "16.21",
+        "versionCode": "22",
+        "versionName": "16.22",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
