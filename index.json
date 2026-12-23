@@ -51,12 +51,12 @@
         "name": "Drime",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.drime",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.drime-v16.11.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.drime-v16.12.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.drime.png"
         },
         "extensionLib": "16",
-        "versionCode": "11",
-        "versionName": "16.11",
+        "versionCode": "12",
+        "versionName": "16.12",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -71,12 +71,12 @@
         "name": "Gofile",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.gofile",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.gofile-v16.13.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.gofile-v16.14.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.gofile.png"
         },
         "extensionLib": "16",
-        "versionCode": "13",
-        "versionName": "16.13",
+        "versionCode": "14",
+        "versionName": "16.14",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -91,12 +91,12 @@
         "name": "Google Drive",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.googledrive",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.googledrive-v16.40.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.googledrive-v16.41.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.googledrive.png"
         },
         "extensionLib": "16",
-        "versionCode": "40",
-        "versionName": "16.40",
+        "versionCode": "41",
+        "versionName": "16.41",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -111,12 +111,12 @@
         "name": "MediaFire",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.mediafire",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.mediafire-v16.24.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.mediafire-v16.25.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.mediafire.png"
         },
         "extensionLib": "16",
-        "versionCode": "24",
-        "versionName": "16.24",
+        "versionCode": "25",
+        "versionName": "16.25",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -131,12 +131,12 @@
         "name": "MEGA",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.meganz",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.meganz-v16.33.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.meganz-v16.35.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.meganz.png"
         },
         "extensionLib": "16",
-        "versionCode": "33",
-        "versionName": "16.33",
+        "versionCode": "35",
+        "versionName": "16.35",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
