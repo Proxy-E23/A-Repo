@@ -71,12 +71,12 @@
         "name": "Gofile",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.gofile",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.gofile-v16.9.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.gofile-v16.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.gofile.png"
         },
         "extensionLib": "16",
-        "versionCode": "9",
-        "versionName": "16.9",
+        "versionCode": "10",
+        "versionName": "16.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
