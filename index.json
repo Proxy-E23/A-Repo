@@ -31,12 +31,12 @@
         "name": "Collected Notes",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.collectednotes",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.collectednotes-v16.18.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.collectednotes-v16.19.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.collectednotes.png"
         },
         "extensionLib": "16",
-        "versionCode": "18",
-        "versionName": "16.18",
+        "versionCode": "19",
+        "versionName": "16.19",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -91,12 +91,12 @@
         "name": "Google Drive",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.googledrive",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.googledrive-v16.41.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-all.googledrive-v16.43.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.googledrive.png"
         },
         "extensionLib": "16",
-        "versionCode": "41",
-        "versionName": "16.41",
+        "versionCode": "43",
+        "versionName": "16.43",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -257,12 +257,12 @@
         "name": "DantalianSubs",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.dantaliansubs",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-es.dantaliansubs-v16.14.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-es.dantaliansubs-v16.15.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.dantaliansubs.png"
         },
         "extensionLib": "16",
-        "versionCode": "14",
-        "versionName": "16.14",
+        "versionCode": "15",
+        "versionName": "16.15",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -377,12 +377,12 @@
         "name": "Wing Zero Plus",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.wingzeroplus",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-es.wingzeroplus-v16.19.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-es.wingzeroplus-v16.20.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.wingzeroplus.png"
         },
         "extensionLib": "16",
-        "versionCode": "19",
-        "versionName": "16.19",
+        "versionCode": "20",
+        "versionName": "16.20",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
