@@ -374,22 +374,22 @@
         ]
       },
       {
-        "name": "Wing Zero Plus",
+        "name": "Wing Zero Network",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.wingzeroplus",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-es.wingzeroplus-v16.20.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-es.wingzeroplus-v16.21.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.wingzeroplus.png"
         },
         "extensionLib": "16",
-        "versionCode": "20",
-        "versionName": "16.20",
-        "contentWarning": "CONTENT_WARNING_SAFE",
+        "versionCode": "21",
+        "versionName": "16.21",
+        "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
-            "id": "5551307572624250941",
-            "name": "Wing Zero Plus",
+            "id": "9150428850164464528",
+            "name": "Wing Zero Network",
             "language": "es",
-            "homeUrl": "https://plus.wing-zero-network.org"
+            "homeUrl": "https://wing-zero-network.org/v2"
           }
         ]
       }
