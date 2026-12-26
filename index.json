@@ -334,6 +334,26 @@
         ]
       },
       {
+        "name": "H-La",
+        "packageName": "eu.kanade.tachiyomi.animeextension.es.hla",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/apk/aniyomi-es.hla-v16.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/Proxy-E23/A-Repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.hla.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1610132163303221875",
+            "name": "H-La",
+            "language": "es",
+            "homeUrl": "https://hentaila.com"
+          }
+        ]
+      },
+      {
         "name": "Kite Subs",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.kitesubs",
         "resources": {
